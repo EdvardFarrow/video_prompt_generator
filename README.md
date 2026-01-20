@@ -24,19 +24,21 @@
 ### Вариант 1: Запуск через uv (Рекомендуется)
 
 Если у вас установлен uv, просто выполните:
-    ```Bash
-    uv run main.py
-    ```
+
+```bash
+uv run main.py
+```
 
 Все зависимости установятся автоматически в изолированное окружение.
 
 ### Вариант 2: Классический запуск (pip)
-    ```Bash
-    python -m venv .venv
-    source .venv/bin/activate  # Для Windows: .venv\Scripts\activate
-    pip install -r requirements.txt
-    python main.py
-    ```
+
+```bash
+python -m venv .venv
+source .venv/bin/activate  # Для Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python main.py
+```
 
 **Настройки (.env)**
 
