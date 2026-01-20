@@ -1,0 +1,32 @@
+# --- Python Core ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments (uv uses .venv) ---
+.venv/
+venv/
+env/
+
+# --- Environment Variables (SECRETS) ---
+.env
+.env.*
+!.env.example
+
+# --- Project Artifacts (Output files) ---
+# Игнорируем результаты работы скрипта, чтобы не тащить их в Git
+*.xlsx
+*.csv
+
+# --- IDE Settings (Personal preferences) ---
+.idea/
+.vscode/
+*.swp
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+
